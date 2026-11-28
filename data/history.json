@@ -230,7 +230,7 @@
   },
   {
     "date": "2026-12-09-2030",
-    "status": "rendered",
+    "status": "posted",
     "source": "gi5sORTrvjI-p009",
     "start": 115.5,
     "length": 30,
@@ -240,7 +240,8 @@
       "Arctic terns migrate from the Arctic to Antarctica and back every year.",
       "the king of hearts is the only king in a deck without a mustache."
     ],
-    "mode": "highlight"
+    "mode": "highlight",
+    "postAt": "2026-12-08T15:00:00.000Z"
   },
   {
     "date": "2026-12-10-2030",
