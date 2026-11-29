@@ -245,7 +245,7 @@
   },
   {
     "date": "2026-12-10-2030",
-    "status": "rendered",
+    "status": "posted",
     "source": "gi5sORTrvjI-p010",
     "start": 543.5,
     "length": 30,
@@ -255,7 +255,8 @@
       "Pluto has not completed a single orbit of the Sun since it was discovered in 1930.",
       "male seahorses are the ones that carry the babies."
     ],
-    "mode": "highlight"
+    "mode": "highlight",
+    "postAt": "2026-12-09T15:00:00.000Z"
   },
   {
     "date": "2026-12-11-2030",
