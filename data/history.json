@@ -260,7 +260,7 @@
   },
   {
     "date": "2026-12-11-2030",
-    "status": "rendered",
+    "status": "posted",
     "source": "cmbyetOax5k-p001",
     "start": 116,
     "length": 15,
@@ -268,7 +268,8 @@
       "sloths usually climb down from their trees about once a week to poop.",
       "Halley's Comet returns about every 76 years."
     ],
-    "mode": "highlight"
+    "mode": "highlight",
+    "postAt": "2026-12-10T15:00:00.000Z"
   },
   {
     "date": "2026-12-12-2030",
