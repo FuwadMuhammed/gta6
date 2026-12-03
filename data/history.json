@@ -288,7 +288,7 @@
   },
   {
     "date": "2026-12-13-2030",
-    "status": "rendered",
+    "status": "posted",
     "source": "cmbyetOax5k-p003",
     "start": 42.5,
     "length": 15,
@@ -296,7 +296,8 @@
       "Earth's inner core is about as hot as the surface of the Sun.",
       "starfish do not have a brain."
     ],
-    "mode": "random"
+    "mode": "random",
+    "postAt": "2026-12-12T15:00:00.000Z"
   },
   {
     "date": "2026-12-14-2030",
