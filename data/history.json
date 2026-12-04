@@ -301,7 +301,7 @@
   },
   {
     "date": "2026-12-14-2030",
-    "status": "rendered",
+    "status": "posted",
     "source": "cmbyetOax5k-p004",
     "start": 42.5,
     "length": 30,
@@ -311,7 +311,8 @@
       "cheetahs are the fastest land animals.",
       "male platypuses have venomous spurs on their hind legs."
     ],
-    "mode": "highlight"
+    "mode": "highlight",
+    "postAt": "2026-12-13T15:00:00.000Z"
   },
   {
     "date": "2026-12-15-2030",
