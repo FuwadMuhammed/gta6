@@ -329,7 +329,7 @@
   },
   {
     "date": "2026-12-16-2030",
-    "status": "rendered",
+    "status": "posted",
     "source": "gi5sORTrvjI-p011",
     "start": 227.5,
     "length": 30,
@@ -338,7 +338,8 @@
       "Albert Einstein won his Nobel Prize for the photoelectric effect, not relativity.",
       "helium was discovered on the Sun before it was found on Earth."
     ],
-    "mode": "highlight"
+    "mode": "highlight",
+    "postAt": "2026-12-15T15:00:00.000Z"
   },
   {
     "date": "2026-12-17-2030",
