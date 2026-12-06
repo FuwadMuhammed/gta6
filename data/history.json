@@ -343,7 +343,7 @@
   },
   {
     "date": "2026-12-17-2030",
-    "status": "rendered",
+    "status": "posted",
     "source": "gi5sORTrvjI-p012",
     "start": 209,
     "length": 15,
@@ -351,7 +351,8 @@
       "Nepal has the only national flag that is not a rectangle.",
       "Uranus rotates on its side compared with most other planets."
     ],
-    "mode": "highlight"
+    "mode": "highlight",
+    "postAt": "2026-12-16T15:00:00.000Z"
   },
   {
     "date": "2026-12-18-2030",
