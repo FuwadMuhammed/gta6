@@ -356,7 +356,7 @@
   },
   {
     "date": "2026-12-18-2030",
-    "status": "rendered",
+    "status": "posted",
     "source": "yQkb6x6IavY-p000",
     "start": 19,
     "length": 30,
@@ -366,7 +366,8 @@
       "the first modern Olympic Games were held in Athens in 1896.",
       "the PlayStation grew out of a canceled partnership between Sony and Nintendo."
     ],
-    "mode": "highlight"
+    "mode": "highlight",
+    "postAt": "2026-12-17T15:00:00.000Z"
   },
   {
     "date": "2026-12-19-2030",
