@@ -371,7 +371,7 @@
   },
   {
     "date": "2026-12-19-2030",
-    "status": "rendered",
+    "status": "posted",
     "source": "gi5sORTrvjI-p003",
     "start": 391.5,
     "length": 15,
@@ -379,7 +379,8 @@
       "the International Space Station orbits Earth about every ninety minutes.",
       "Marie Curie was the first person to win two Nobel Prizes."
     ],
-    "mode": "highlight"
+    "mode": "highlight",
+    "postAt": "2026-12-18T15:00:00.000Z"
   },
   {
     "date": "2026-12-20-2030",
