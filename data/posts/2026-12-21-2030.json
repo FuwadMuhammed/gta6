@@ -1,0 +1,17 @@
+{
+  "instagram": {
+    "id": "6b1b32cb1f13833596b844e9",
+    "dueAt": "2026-12-20T15:00:00.000Z",
+    "status": "scheduled"
+  },
+  "linkedin": {
+    "id": "6b1b32cb530e41ba4fe0d34b",
+    "dueAt": "2026-12-20T15:00:00.000Z",
+    "status": "scheduled"
+  },
+  "youtube": {
+    "id": "6b1b32cc530e41ba4fe0d34c",
+    "dueAt": "2026-12-20T15:00:00.000Z",
+    "status": "scheduled"
+  }
+}
