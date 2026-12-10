@@ -384,7 +384,7 @@
   },
   {
     "date": "2026-12-20-2030",
-    "status": "rendered",
+    "status": "posted",
     "source": "gi5sORTrvjI-p000",
     "start": 43.5,
     "length": 15,
@@ -392,7 +392,8 @@
       "a dog named Laika was the first animal to orbit Earth.",
       "polar bears have black skin under their fur."
     ],
-    "mode": "highlight"
+    "mode": "highlight",
+    "postAt": "2026-12-19T15:00:00.000Z"
   },
   {
     "date": "2026-12-21-2030",
