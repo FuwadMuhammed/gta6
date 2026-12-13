@@ -426,7 +426,7 @@
   },
   {
     "date": "2026-12-23-2030",
-    "status": "rendered",
+    "status": "posted",
     "source": "gi5sORTrvjI-p013",
     "start": 427,
     "length": 30,
@@ -436,7 +436,8 @@
       "dolphins sleep with half of their brain at a time.",
       "the word robot comes from a Czech word for forced labor."
     ],
-    "mode": "highlight"
+    "mode": "highlight",
+    "postAt": "2026-12-22T15:00:00.000Z"
   },
   {
     "date": "2026-12-24-2030",
