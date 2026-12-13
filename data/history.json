@@ -441,7 +441,7 @@
   },
   {
     "date": "2026-12-24-2030",
-    "status": "rendered",
+    "status": "posted",
     "source": "gi5sORTrvjI-p004",
     "start": 334.5,
     "length": 15,
@@ -449,7 +449,8 @@
       "a dog's nose print is unique, like a human fingerprint.",
       "ants breathe through tiny holes in their bodies."
     ],
-    "mode": "highlight"
+    "mode": "highlight",
+    "postAt": "2026-12-23T15:00:00.000Z"
   },
   {
     "date": "2026-12-25-2030",
