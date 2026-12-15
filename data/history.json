@@ -454,7 +454,7 @@
   },
   {
     "date": "2026-12-25-2030",
-    "status": "rendered",
+    "status": "posted",
     "source": "cmbyetOax5k-p000",
     "start": 454,
     "length": 30,
@@ -464,7 +464,8 @@
       "fireflies make light through a chemical reaction in their bodies.",
       "the smallest bone in your body is inside your ear."
     ],
-    "mode": "highlight"
+    "mode": "highlight",
+    "postAt": "2026-12-24T15:00:00.000Z"
   },
   {
     "date": "2026-12-26-2030",
