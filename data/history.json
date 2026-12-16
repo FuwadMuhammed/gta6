@@ -469,7 +469,7 @@
   },
   {
     "date": "2026-12-26-2030",
-    "status": "rendered",
+    "status": "posted",
     "source": "gi5sORTrvjI-p001",
     "start": 334,
     "length": 15,
@@ -477,7 +477,8 @@
       "the femur is the longest bone in the human body.",
       "crows can recognize individual human faces and remember them for years."
     ],
-    "mode": "highlight"
+    "mode": "highlight",
+    "postAt": "2026-12-25T15:00:00.000Z"
   },
   {
     "date": "2026-12-27-2030",
