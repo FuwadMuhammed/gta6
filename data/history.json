@@ -482,7 +482,7 @@
   },
   {
     "date": "2026-12-27-2030",
-    "status": "rendered",
+    "status": "posted",
     "source": "gi5sORTrvjI-p002",
     "start": 26.5,
     "length": 30,
@@ -492,7 +492,8 @@
       "tigers have striped skin as well as striped fur.",
       "cashews grow attached to a fruit called the cashew apple."
     ],
-    "mode": "highlight"
+    "mode": "highlight",
+    "postAt": "2026-12-26T15:00:00.000Z"
   },
   {
     "date": "2026-12-28-2030",
